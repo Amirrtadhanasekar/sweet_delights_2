@@ -1,0 +1,253 @@
+.wishlist-page {
+  min-height: 100vh;
+  background: var(--chocolate-cream);
+  padding: 2rem 0;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--chocolate-white);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(60, 36, 20, 0.1);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.page-icon {
+  font-size: 3rem;
+  color: var(--chocolate-red);
+}
+
+.header-content h1 {
+  margin: 0 0 0.5rem 0;
+  color: var(--chocolate-dark);
+}
+
+.header-content p {
+  margin: 0;
+  color: var(--chocolate-medium);
+  font-size: 1.1rem;
+}
+
+.wishlist-count {
+  background: var(--chocolate-gold);
+  color: var(--chocolate-dark);
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.auth-required {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--chocolate-white);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(60, 36, 20, 0.1);
+}
+
+.auth-required .heart-icon {
+  font-size: 4rem;
+  color: var(--chocolate-red);
+  margin-bottom: 1rem;
+}
+
+.auth-required h2 {
+  margin-bottom: 1rem;
+  color: var(--chocolate-dark);
+}
+
+.auth-required p {
+  margin-bottom: 2rem;
+  color: var(--chocolate-medium);
+  font-size: 1.1rem;
+}
+
+.empty-wishlist {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.empty-content {
+  text-align: center;
+  background: var(--chocolate-white);
+  padding: 4rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(60, 36, 20, 0.1);
+  max-width: 500px;
+}
+
+.empty-icon {
+  font-size: 5rem;
+  color: var(--chocolate-red);
+  margin-bottom: 1.5rem;
+  opacity: 0.7;
+}
+
+.empty-content h2 {
+  margin-bottom: 1rem;
+  color: var(--chocolate-dark);
+}
+
+.empty-content p {
+  margin-bottom: 2rem;
+  color: var(--chocolate-medium);
+  font-size: 1.1rem;
+}
+
+.empty-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.wishlist-content {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.wishlist-actions {
+  text-align: center;
+  background: var(--chocolate-white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(60, 36, 20, 0.1);
+}
+
+.wishlist-stats {
+  background: var(--chocolate-white);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(60, 36, 20, 0.1);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--chocolate-cream);
+  border-radius: 12px;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--chocolate-dark);
+  display: block;
+}
+
+.stat-label {
+  color: var(--chocolate-medium);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .wishlist-page {
+    padding: 1rem 0;
+  }
+  
+  .page-header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .page-icon {
+    font-size: 2.5rem;
+  }
+  
+  .wishlist-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .empty-content {
+    padding: 2rem;
+    margin: 1rem;
+  }
+  
+  .empty-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .wishlist-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .page-header {
+    padding: 1rem;
+  }
+  
+  .header-content h1 {
+    font-size: 1.75rem;
+  }
+  
+  .wishlist-count {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+  }
+  
+  .empty-content {
+    padding: 1.5rem;
+  }
+  
+  .empty-icon {
+    font-size: 4rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wishlist-grid > * {
+  animation: fadeIn 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.wishlist-grid > *:nth-child(1) { animation-delay: 0.1s; }
+.wishlist-grid > *:nth-child(2) { animation-delay: 0.2s; }
+.wishlist-grid > *:nth-child(3) { animation-delay: 0.3s; }
+.wishlist-grid > *:nth-child(4) { animation-delay: 0.4s; }

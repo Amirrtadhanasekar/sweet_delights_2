@@ -1,0 +1,240 @@
+.footer {
+  background: var(--chocolate-gradient);
+  color: var(--chocolate-white);
+  margin-top: auto;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 3rem 0 2rem;
+}
+
+.footer-section h3,
+.footer-section h4,
+.footer-section h5 {
+  color: var(--chocolate-gold);
+  margin-bottom: 1rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.footer-brand .brand-icon {
+  font-size: 2rem;
+  color: var(--chocolate-gold);
+  margin-right: 0.5rem;
+}
+
+.footer-brand h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.brand-description {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  color: var(--chocolate-cream);
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--chocolate-white);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background: var(--chocolate-gold);
+  color: var(--chocolate-dark);
+  transform: translateY(-3px);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: var(--chocolate-cream);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: var(--chocolate-gold);
+}
+
+.contact-info {
+  margin-bottom: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.contact-icon {
+  color: var(--chocolate-gold);
+  margin-right: 0.75rem;
+  margin-top: 0.1rem;
+  min-width: 16px;
+}
+
+.newsletter h5 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.newsletter p {
+  font-size: 0.9rem;
+  color: var(--chocolate-cream);
+  margin-bottom: 1rem;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.newsletter-input {
+  padding: 0.75rem;
+  border: 1px solid var(--chocolate-accent);
+  border-radius: 8px;
+  background: var(--chocolate-white);
+  color: var(--chocolate-dark);
+  font-size: 0.9rem;
+}
+
+.newsletter-input::placeholder {
+  color: var(--chocolate-light);
+}
+
+.newsletter-btn {
+  padding: 0.75rem 1.5rem;
+  background: var(--gold-gradient);
+  color: var(--chocolate-dark);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-btn:hover {
+  background: var(--chocolate-gold);
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.5rem 0;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--chocolate-cream);
+}
+
+.payment-methods {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.payment-icons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.payment-icon {
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem 0 1rem;
+  }
+  
+  .footer-section {
+    text-align: center;
+  }
+  
+  .footer-brand {
+    justify-content: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+  
+  .contact-item {
+    justify-content: center;
+  }
+  
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .newsletter-form {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .newsletter-form {
+    max-width: 250px;
+  }
+  
+  .footer-brand h3 {
+    font-size: 1.25rem;
+  }
+  
+  .footer-brand .brand-icon {
+    font-size: 1.5rem;
+  }
+}

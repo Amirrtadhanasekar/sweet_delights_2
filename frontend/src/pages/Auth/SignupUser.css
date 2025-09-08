@@ -1,0 +1,71 @@
+.signup-container {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.signup-container .auth-right {
+  padding: 2rem 4rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.password-strength {
+  margin-top: 0.5rem;
+}
+
+.password-strength small {
+  color: var(--chocolate-light);
+  font-size: 0.8rem;
+}
+
+.terms-link {
+  color: var(--chocolate-gold);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.terms-link:hover {
+  color: var(--chocolate-dark);
+  text-decoration: underline;
+}
+
+.checkbox-label {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--chocolate-medium);
+}
+
+/* Additional responsive styles for signup */
+@media (max-width: 768px) {
+  .signup-container .auth-right {
+    padding: 2rem;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .checkbox-label {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .signup-container .auth-right {
+    padding: 1.5rem;
+  }
+  
+  .auth-header h2 {
+    font-size: 1.5rem;
+  }
+  
+  .auth-header p {
+    font-size: 1rem;
+  }
+}
